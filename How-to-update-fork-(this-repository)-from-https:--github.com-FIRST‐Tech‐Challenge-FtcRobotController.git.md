@@ -15,7 +15,7 @@ git fetch upstream
 git merge upstream/master
 ```
 
-Before pushing to the master branch of the fork, disable the branch protection (if using a non-admin account)
+Before pushing to the master branch of the fork, disable the branch protection (if using a non-admin account) under Settings
 
 ```
 git push origin master
