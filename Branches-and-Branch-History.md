@@ -1,3 +1,9 @@
+# Branches
+
+* `master` - **locked** - only used to update fork from FTC source repo
+* `competition-2026-decode` - branch to be used for the _DECODE_ competition
+* `competition-2025-01-kingston` - **locked** - branch used for into _Into the Deep_ competition
+
 # History & Changelog
 
 ```
