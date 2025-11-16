@@ -24,6 +24,7 @@ git push origin master
 Update the TeamCode branches, e.g. competition-2025-01-kingston
 
 ```
+git checkout <branch>
 git merge master
 git push
 ```
