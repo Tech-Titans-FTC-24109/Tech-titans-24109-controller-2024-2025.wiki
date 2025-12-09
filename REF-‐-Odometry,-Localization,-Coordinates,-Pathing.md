@@ -1,0 +1,16 @@
+## Odometry
+
+## Localization
+
+## Coordinates
+
+* Decode field - https://www.chiefdelphi.com/t/decode-field-map/506135
+* FTC Field Coordinate System Definition - https://ftc-docs.firstinspires.org/en/latest/game_specific_resources/field_coordinate_system/field-coordinate-system.html
+
+## Pathing
+
+### Pedropathing
+
+* Path follower with on-the-fly path creation
+* https://pedropathing.com/docs/pathing
+* Requires odometry/localization & omnidirectional drive
