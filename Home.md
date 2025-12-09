@@ -1,1 +1,5 @@
-Welcome to the Tech-titans-24109-controller-2024-2025 wiki!
+**Welcome to the Tech Titans 24109 Controller Wiki**
+
+# Decode Season
+
+* [Game Resources](https://ftc-resources.firstinspires.org/ftc/game)
