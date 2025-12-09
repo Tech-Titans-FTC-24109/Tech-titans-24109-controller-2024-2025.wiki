@@ -25,3 +25,4 @@
 
 * Application of geometry to the control of various robot mechanisms
 * https://gm0.org/en/latest/docs/software/concepts/kinematics.html
+* General Match - https://www.mathsisfun.com/algebra/trigonometry.html
