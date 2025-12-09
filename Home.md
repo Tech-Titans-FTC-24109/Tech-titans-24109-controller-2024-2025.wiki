@@ -3,3 +3,4 @@
 # Decode Season
 
 * [Game Resources](https://ftc-resources.firstinspires.org/ftc/game)
+* [Manual Chatbot](https://ftc-cmchatbot.firstinspires.org/)
