@@ -1,6 +1,14 @@
 ## Odometry
 
 * https://gm0.org/en/latest/docs/software/concepts/odometry.html
+* Odometry 101 - https://www.youtube.com/watch?v=Av9ZMjS--gY
+    * deriving the math
+    * motor separate from encoders - 3d printed + CNC + special encoder
+    * calibration
+
+### Components
+
+* SparkFun Optical Tracking Odometry Sensor - https://www.sparkfun.com/products/24904
 
 ### Encoders
 
