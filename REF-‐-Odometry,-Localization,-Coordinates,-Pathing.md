@@ -20,3 +20,8 @@
 * Path follower with on-the-fly path creation
 * https://pedropathing.com/docs/pathing
 * Requires odometry/localization & omnidirectional drive
+
+## Kinematics
+
+* Application of geometry to the control of various robot mechanisms
+* https://gm0.org/en/latest/docs/software/concepts/kinematics.html
