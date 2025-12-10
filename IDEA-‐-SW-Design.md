@@ -10,6 +10,7 @@
 * Command system - https://docs.ftclib.org/ftclib/command-base/command-system
     * scheduling of commands and detecting resource conflicts
     * allows parallel and linear execution of command groups
+    * See also CommandMessage in repo https://github.com/Jellyfish4654/Decode/blob/master/TeamCode/src/main/java/org/firstinspires/ftc/teamcode/Framework/Auto/messages/DriveCommandMessage.java
 
 ## Tnt FTC Core
 
