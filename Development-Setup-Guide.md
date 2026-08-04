@@ -57,12 +57,12 @@ Launch Android Studio and open the newly cloned project folder.
 **Via Terminal**
 
 ```bash
-git checkout competition-2026
+git checkout competition-2026-decode
 ```
 
 **Via Android Studio**
 
-Use the **Git Branches** menu in the Git context menu and select **competition-2026**.
+Use the **Git Branches** menu in the Git context menu and select **competition-2026-decode**.
 
 ---
 
