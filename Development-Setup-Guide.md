@@ -36,7 +36,7 @@ We use Android Studio for our FTC development. The easiest way to manage it is t
    - https://www.jetbrains.com/toolbox-app/
 2. Open the Toolbox and install the latest **stable** version of **Android Studio**.
    - Avoid **Nightly** or **Canary** builds.
-   - The **Quail** release is currently recommended.
+   - The **Rabbit** release is currently recommended.
 
 ---
 
